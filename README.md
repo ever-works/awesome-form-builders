@@ -6,7 +6,7 @@ A curated directory of online form builders, open-source form tools and form bac
 
 - [Conversational Forms (2)](#conversational-forms)
 - [Form Backends for Developers (4)](#form-backends-for-developers)
-- [Online Form Builders (9)](#online-form-builders)
+- [Online Form Builders (10)](#online-form-builders)
 - [Open-Source Forms (4)](#open-source-forms)
 - [Payment & Order Forms (1)](#payment--order-forms)
 - [WordPress Form Plugins (3)](#wordpress-form-plugins)
@@ -28,6 +28,7 @@ A curated directory of online form builders, open-source form tools and form bac
 
 - [Cognito Forms](https://www.cognitoforms.com/) - Cognito Forms is an online form builder featuring calculations, repeating sections, and payment collection. It is designed for businesses needing complex forms, registrations, and online payments. A free plan is offered with paid tiers for more features. ([Read more](/details/cognito-forms.md)) `Freemium` `Payment Forms` `API`
 - [Fillout](https://www.fillout.com/) - Fillout is a modern form builder with advanced conditional logic, calculations, and integrations with databases like Airtable and Notion. It targets product teams and marketers building signup flows and intake forms. A generous free plan is available with paid upgrades. ([Read more](/details/fillout.md)) `Freemium` `API` `AI-Powered`
+- [FormPine](https://formpine.com/) - FormPine creates editable forms from a prompt or a question list. It supports guest file uploads, public links, QR codes and CSV export.
 - [Google Forms](https://forms.google.com/) - Google Forms is a free survey and form tool integrated with Google Workspace. It is for individuals and organizations creating quizzes, RSVPs, and basic data collection forms. Responses are automatically collected in Google Sheets. ([Read more](/details/google-forms.md)) `Free` `API` `Google Workspace`
 - [Jotform](https://www.jotform.com/) - Jotform is a comprehensive online form builder with a drag-and-drop editor, templates, and payment integrations. It serves businesses of all sizes for lead generation, registrations, and orders. It offers a free tier and paid plans based on submissions and storage. ([Read more](/details/jotform.md)) `Freemium` `API` `Payment Forms` `Enterprise`
 - [Microsoft Forms](https://forms.office.com/) - Microsoft Forms is a survey and quiz tool included with Microsoft 365 and available free for personal Microsoft accounts. It is for education and enterprise users collecting feedback within the Microsoft ecosystem. Responses integrate with Excel and Teams. ([Read more](/details/microsoft-forms.md)) `Free` `Enterprise` `Microsoft 365`
